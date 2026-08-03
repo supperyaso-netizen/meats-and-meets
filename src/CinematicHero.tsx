@@ -182,39 +182,39 @@ export default function CinematicHero() {
       <AtmosphereCanvas />
 
       {/* content */}
-      <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-5 z-10">
+      <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4 sm:px-5 z-10 w-full max-w-full">
 
         {/* logo text */}
-        <div className="h-mark">
-          <h1 className="text-white leading-none" style={{ fontFamily: "'Halo Dek', cursive", fontSize: 'clamp(3rem, 10vw, 7rem)', letterSpacing: '0.04em', textShadow: '0 0 60px rgba(255,120,60,0.15)' }}>
+        <div className="h-mark w-full max-w-[90vw]">
+          <h1 className="text-white leading-none" style={{ fontFamily: "'Halo Dek', cursive", fontSize: 'clamp(2.4rem, 11.5vw, 7rem)', letterSpacing: '0.02em', textShadow: '0 0 60px rgba(255,120,60,0.15)' }}>
             MEATS
           </h1>
-          <div className="flex items-center justify-center gap-4 my-2">
-            <span className="w-2 h-2 rounded-full bg-white/40" />
-            <span className="text-white/60 tracking-[0.4em] uppercase" style={{ fontFamily: "'Halo Dek', cursive", fontSize: 'clamp(0.8rem, 2vw, 1.2rem)' }}>AND</span>
-            <span className="w-2 h-2 rounded-full bg-white/40" />
+          <div className="flex items-center justify-center gap-2 sm:gap-4 my-2">
+            <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-white/40" />
+            <span className="text-white/60 tracking-[0.3em] uppercase" style={{ fontFamily: "'Halo Dek', cursive", fontSize: 'clamp(0.7rem, 2.2vw, 1.2rem)' }}>AND</span>
+            <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-white/40" />
           </div>
-          <h1 className="text-white leading-none" style={{ fontFamily: "'Halo Dek', cursive", fontSize: 'clamp(3rem, 10vw, 7rem)', letterSpacing: '0.04em', textShadow: '0 0 60px rgba(255,120,60,0.15)' }}>
+          <h1 className="text-white leading-none" style={{ fontFamily: "'Halo Dek', cursive", fontSize: 'clamp(2.4rem, 11.5vw, 7rem)', letterSpacing: '0.02em', textShadow: '0 0 60px rgba(255,120,60,0.15)' }}>
             MEET
           </h1>
         </div>
 
         {/* tagline */}
-        <p className="h-tag font-accent text-white/30 tracking-[0.35em] uppercase mt-6"
-          style={{ fontSize: 'clamp(0.6rem, 1.5vw, 0.8rem)' }}>
+        <p className="h-tag font-accent text-white/30 tracking-[0.25em] uppercase mt-6"
+          style={{ fontSize: 'clamp(0.55rem, 1.6vw, 0.8rem)' }}>
           Fresh. Premium. Every Day.
         </p>
 
         {/* subtitle */}
-        <p className="h-sub font-accent text-white/45 tracking-[0.2em] uppercase mt-10 mb-8"
-          style={{ fontSize: 'clamp(1rem, 3vw, 2.2rem)' }}>
+        <p className="h-sub font-accent text-white/45 tracking-[0.15em] uppercase mt-10 mb-8"
+          style={{ fontSize: 'clamp(0.95rem, 3.4vw, 2.2rem)' }}>
           Where Fire Meets <span style={{ background: 'linear-gradient(135deg, #eb4d38, #f47563)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Flavor</span>
         </p>
 
         {/* ctas */}
-        <div className="h-ctas">
+        <div className="h-ctas w-full flex justify-center px-4">
           <button onClick={scrollToMenu}
-            className="group relative overflow-hidden rounded-full px-9 py-4 font-accent font-semibold text-sm tracking-wide bg-white/10 text-white border border-white/20 hover:bg-white/15 hover:border-white/40 backdrop-blur-md transition-all duration-500">
+            className="group relative overflow-hidden rounded-full px-7 sm:px-9 py-3.5 sm:py-4 font-accent font-semibold text-xs sm:text-sm tracking-wide bg-white/10 text-white border border-white/20 hover:bg-white/15 hover:border-white/40 backdrop-blur-md transition-all duration-500 whitespace-nowrap">
             <span className="relative z-10 inline-flex items-center gap-2">
               Explore Menu
               <ChevronDown size={15} className="group-hover:translate-y-0.5 transition-transform" />

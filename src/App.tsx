@@ -248,7 +248,7 @@ function AboutSection() {
             transition={{ duration: 0.8 }}
           >
             <span className="inline-block px-3 py-1 fire-gradient/20 text-fire-400 text-xs font-accent tracking-widest uppercase rounded-full mb-4 border border-fire-500/20">Our Story</span>
-            <h2 className="font-display text-3xl md:text-5xl font-bold text-white mb-6 leading-tight">
+            <h2 className="font-display text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-6 leading-tight text-balance">
               Where Every Bite<br />
               <span className="fire-text">Tells a Story</span>
             </h2>
@@ -258,7 +258,7 @@ function AboutSection() {
             <p className="text-smoke-400 leading-relaxed mb-8">
               From our signature Moru Moru Chicken to our legendary Shawarma, every dish is crafted with love, fire, and an unwavering commitment to flavor. We don't just serve food — we create experiences.
             </p>
-            <div className="flex gap-8">
+            <div className="flex flex-wrap justify-start gap-x-8 gap-y-4">
               {[
                 { value: '4.4', label: 'Rating', icon: Star },
                 { value: '175+', label: 'Reviews', icon: MessageCircle },
@@ -318,7 +318,7 @@ function SignatureDishes({ dishes, onSelectDish }: { dishes: typeof SIGNATURE_DI
           className="text-center mb-16"
         >
           <span className="inline-block px-3 py-1 fire-gradient/20 text-fire-400 text-xs font-accent tracking-widest uppercase rounded-full mb-4 border border-fire-500/20">Signature Dishes</span>
-          <h2 className="font-display text-3xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="font-display text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-4 text-balance">
             Our <span className="fire-text">Crown Jewels</span>
           </h2>
           <p className="text-smoke-400 max-w-lg mx-auto font-accent">Dishes that made us legendary in Dindigul</p>
@@ -375,7 +375,7 @@ function MenuSection({ categories, activeCategory, setCategory, dishes, onSelect
           className="text-center mb-12"
         >
           <span className="inline-block px-3 py-1 fire-gradient/20 text-fire-400 text-xs font-accent tracking-widest uppercase rounded-full mb-4 border border-fire-500/20">Our Menu</span>
-          <h2 className="font-display text-3xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="font-display text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-4 text-balance">
             Crafted with <span className="fire-text">Fire & Passion</span>
           </h2>
         </motion.div>
@@ -455,7 +455,7 @@ function GallerySection({ images, onImageClick }: { images: typeof GALLERY_IMAGE
           className="text-center mb-12"
         >
           <span className="inline-block px-3 py-1 fire-gradient/20 text-fire-400 text-xs font-accent tracking-widest uppercase rounded-full mb-4 border border-fire-500/20">Gallery</span>
-          <h2 className="font-display text-3xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="font-display text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-4 text-balance">
             A Feast for the <span className="fire-text">Eyes</span>
           </h2>
         </motion.div>
@@ -498,10 +498,10 @@ function ReviewsSection({ reviews }: { reviews: typeof REVIEWS }) {
           className="text-center mb-12"
         >
           <span className="inline-block px-3 py-1 fire-gradient/20 text-fire-400 text-xs font-accent tracking-widest uppercase rounded-full mb-4 border border-fire-500/20">Reviews</span>
-          <h2 className="font-display text-3xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="font-display text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-4 text-balance">
             What People <span className="fire-text">Say</span>
           </h2>
-          <div className="flex items-center justify-center gap-2 mt-4">
+          <div className="flex items-center justify-center gap-2 mt-4 flex-wrap">
             <div className="flex">
               {[...Array(5)].map((_, i) => (
                 <Star key={i} size={20} className={i < 4 ? 'text-fire-400 fill-fire-400' : 'text-fire-400'} />
@@ -558,7 +558,7 @@ function ContactSection() {
           className="text-center mb-16"
         >
           <span className="inline-block px-3 py-1 fire-gradient/20 text-fire-400 text-xs font-accent tracking-widest uppercase rounded-full mb-4 border border-fire-500/20">Contact</span>
-          <h2 className="font-display text-3xl md:text-5xl font-bold text-white mb-4">
+          <h2 className="font-display text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-4 text-balance">
             Visit <span className="fire-text">Us Today</span>
           </h2>
         </motion.div>
@@ -568,9 +568,9 @@ function ContactSection() {
             initial={{ opacity: 0, x: -30 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="glass rounded-2xl p-8"
+            className="glass rounded-2xl p-5 sm:p-8"
           >
-            <h3 className="font-display text-2xl font-bold text-white mb-6">Find Us</h3>
+            <h3 className="font-display text-xl sm:text-2xl font-bold text-white mb-6">Find Us</h3>
 
             <div className="space-y-5">
               <div className="flex items-start gap-4">
